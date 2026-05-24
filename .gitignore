@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Whisper / CTranslate2 modelek (nagy fájlok)
+whisper_ct2_magyar/
+whisper_lora_magyar/
+*.bin
+*.safetensors
+*.pt
+*.ot
+
+# HuggingFace cache
+.cache/
+
+# Auto-tanító adatok (személyes hangfelvételek)
+tanito_adatok/
+*.wav
+*.mp3
+*.flac
+*.ogg
+
+# Naplók és biztonsági mentések
+*.log
+*.bak
+backup_*/
+
+# IDE és rendszerfájlok
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Környezeti változók
+.env
+*.env
